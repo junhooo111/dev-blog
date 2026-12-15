@@ -23,5 +23,16 @@ velog(그리고 이후 dev.to)에 올리는 글의 원문·이미지·말투 규
 - 숫자와 사실은 올리기 직전에 해당 프로젝트 저장소에서 다시 확인한다.
 - 커밋·푸시는 사용자가 요청할 때만 한다.
 
+## 다른 PC·휴대폰에서 쓰기
+이 레포 하나만 받으면 어디서든 이어서 쓸 수 있게 만들어 두었다. 규칙의 원본은 이 레포 안에 있다.
+
+| 환경 | 방법 |
+|---|---|
+| 다른 PC(집 등) | 1) `gh auth login` 으로 개인 계정 로그인 2) `gh repo clone junhooo111/dev-blog` 3) 레포 안에서 로컬 설정: `git config --local user.name junhooo111`, `user.email 26132746+junhooo111@users.noreply.github.com`, `credential.helper "!gh auth git-credential"` 4) 계정 보호 훅을 Claude 에게 다시 만들어 달라고 한다(훅은 레포에 없다) 5) 다른 레포에서도 블로그 얘기를 하려면 [setup/global-claude-snippet.md](setup/global-claude-snippet.md) 를 `~/.claude/CLAUDE.md` 에 붙인다 |
+| 휴대폰·웹(클라우드 세션) | GitHub 레포를 연결한 Claude Code 세션을 쓴다. 이 PC의 `~/.claude` 는 따라오지 않으므로 **레포 안의 CLAUDE.md 만 읽힌다.** 글 작업은 이 레포에서 세션을 열어서 하는 게 가장 확실하다. 다른 프로젝트 레포에서 글 얘기를 하려면 그 레포 CLAUDE.md 에 snippet 을 넣어 둔다 |
+
+- 글은 `git pull` 로 최신을 받은 뒤 쓰고, 끝나면 커밋·푸시해야 다른 환경에 보인다(푸시는 사용자가 요청할 때).
+- 휴대폰에서는 이미지 파일을 만들거나 스크립트를 돌리기 어렵다. 글 본문과 index.md 갱신 위주로 한다.
+
 ## 프로젝트 링크
 - Dotchi Pet: https://github.com/junhooo111/dotchi-pet
