@@ -10,6 +10,7 @@ velog(그리고 이후 dev.to)에 올리는 글의 원문·이미지·말투 규
 5. 말투 근거가 필요하면 [research/](research/) 를 본다.
 
 ## 글을 쓸 때
+- 병아리 GIF·썸네일은 [scripts/chick/](scripts/chick/README.md) 로 만든다(Dotchi Pet 레포를 옆에 받아 빌드해 둬야 한다).
 - 글 하나는 `posts/YYYY-MM-<slug>/` 폴더에 둔다. 본문은 `post.md`, 이미지는 `img/`.
 - 이미지는 GitHub raw 주소로 건다: `https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/<폴더>/img/<파일>`. 푸시해야 velog에서 뜬다.
 - 초안은 `drafts/` 에 둔다. 올릴 준비가 되면 `posts/` 로 옮긴다.
