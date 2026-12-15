@@ -4,7 +4,7 @@
 
 | 상태 | 제목 | 프로젝트 | 게시일 | URL | 폴더 | 메모 |
 |---|---|---|---|---|---|---|
-| 초안 | 내 AI 동료는 매일 입사 첫날이다. 그래서 저장소에 서랍 네 개를 달았다 | Dotchi Pet | 미게시 | - | [posts/2026-12-repo-as-memory](posts/2026-12-repo-as-memory/post.md) | 한다체 독백, 삐약 사전 5개, 이미지 8장 |
+| 초안 | 내 AI 동료는 매일 입사 첫날이다. 그래서 저장소에 서랍 네 개를 달았다 | Dotchi Pet | 미게시 | - | [posts/2026-12-repo-as-memory](posts/2026-12-repo-as-memory/post.md) | 한다체 독백, 삐약 사전 5개, 병아리 GIF(투명) 9개, 썸네일 PNG 1장 |
 | 초안(옛 형식) | 이미지 파일 없이 코드만으로 80종 픽셀 동물을 그린 방법 | Dotchi Pet | 미게시 | - | [drafts/pixel-engine.md](drafts/pixel-engine.md) | 합니다체 초안. STYLE.md 기준으로 다시 써야 함 |
 
 ## 반응 기록 양식
