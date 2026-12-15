@@ -1,2 +1,2 @@
 # velog 붙여넣기용 파생 파일 (post.md 에서 주석·제목을 뺀 것, 필요할 때 다시 만든다)
-posts/*/paste.md
+posts/*/paste*.md
