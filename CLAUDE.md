@@ -4,15 +4,17 @@ velog(그리고 이후 dev.to)에 올리는 글의 원문·이미지·말투 규
 
 ## 새 글을 쓰기 전에
 1. [STYLE.md](STYLE.md) 를 읽는다(말투, 구성, 삐약 사전, 올리기 전 점검).
-2. [index.md](index.md) 에서 이미 쓴 글과 겹치는 주제가 없는지 본다.
-3. [ideas.md](ideas.md) 에서 후보를 고른다.
-4. 말투 근거가 필요하면 [research/](research/) 를 본다.
+2. [LESSONS.md](LESSONS.md) 를 읽는다(사용자가 어색하다고 지적한 문장·이미지·플랫폼 사례와 점검 목록). 초안을 낸 뒤에도 그 점검 목록을 한 번 돌린다.
+3. [index.md](index.md) 에서 이미 쓴 글과 겹치는 주제가 없는지 본다.
+4. [ideas.md](ideas.md) 에서 후보를 고른다.
+5. 말투 근거가 필요하면 [research/](research/) 를 본다.
 
 ## 글을 쓸 때
 - 글 하나는 `posts/YYYY-MM-<slug>/` 폴더에 둔다. 본문은 `post.md`, 이미지는 `img/`.
 - 이미지는 GitHub raw 주소로 건다: `https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/<폴더>/img/<파일>`. 푸시해야 velog에서 뜬다.
 - 초안은 `drafts/` 에 둔다. 올릴 준비가 되면 `posts/` 로 옮긴다.
 - 글을 올리면 [index.md](index.md) 표에 한 줄(제목, 프로젝트, 게시일, URL, 메모)을 추가한다.
+- 사용자가 다듬어 달라거나 어색하다고 한 것은 글이 끝나기 전에 [LESSONS.md](LESSONS.md) 에 (지적, 고친 방법, 교훈)으로 적는다. 일반화되는 것은 STYLE.md 에도 올린다.
 - 글을 쓰다가 알게 된 말투·구성 교훈은 STYLE.md 에 올리고, 조사한 것은 `research/YYYY-MM-DD-*.md` 로 남긴다(질문, 신뢰도, 확인하지 못한 것 절 필수).
 
 ## dev.to 영어본·초안 발행

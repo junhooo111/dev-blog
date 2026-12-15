@@ -1,6 +1,6 @@
 # 블로그 말투 가이드 (velog)
 
-근거는 [velog 트렌딩 문체 조사](research/2026-12-15-velog-trending-writing-style.md). 글을 쓰거나 고칠 때 이 문서를 먼저 본다.
+근거는 [velog 트렌딩 문체 조사](research/2026-12-15-velog-trending-writing-style.md). 글을 쓰거나 고칠 때 이 문서를 먼저 본다. 실제로 지적받은 사례와 점검 목록은 [LESSONS.md](LESSONS.md).
 
 ## 정착한 말투: 한다체 독백
 - 어미는 **~했다 / ~다 / ~인 것 같다**. 높임말(~습니다, ~해요)은 쓰지 않는다. 혼잣말처럼 쓰되 독자가 읽는다는 건 잊지 않는다.
