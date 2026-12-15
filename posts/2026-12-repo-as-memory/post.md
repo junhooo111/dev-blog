@@ -8,7 +8,7 @@ velog 첫 글 초안 (한국어, 한다체 독백, 유머 강화판. STYLE.md �
 - 태그 제안: AI, ClaudeCode, 개인프로젝트, 개발일지, 문서화
 -->
 
-# AI는 어제를 기억 못 한다. 그래서 결정 기록 15개를 하루에 몰아 썼다
+# 내 AI 동료는 매일 입사 첫날이다. 그래서 저장소에 서랍 네 개를 달았다
 
 ![병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-hello.png)
 
