@@ -4,7 +4,7 @@
 
 | 상태 | 제목 | 프로젝트 | 게시일 | URL | 폴더 | 메모 |
 |---|---|---|---|---|---|---|
-| 초안 | AI는 어제를 기억 못 한다. 그래서 결정 기록 15개를 하루에 몰아 썼다 | Dotchi Pet | 미게시 | - | [posts/2026-12-repo-as-memory](posts/2026-12-repo-as-memory/post.md) | 한다체 독백, 병아리 노트 5개, 이미지 8장 |
+| 초안 | AI는 어제를 기억 못 한다. 그래서 결정 기록 15개를 하루에 몰아 썼다 | Dotchi Pet | 미게시 | - | [posts/2026-12-repo-as-memory](posts/2026-12-repo-as-memory/post.md) | 한다체 독백, 삐약 사전 5개, 이미지 8장 |
 | 초안(옛 형식) | 이미지 파일 없이 코드만으로 80종 픽셀 동물을 그린 방법 | Dotchi Pet | 미게시 | - | [drafts/pixel-engine.md](drafts/pixel-engine.md) | 합니다체 초안. STYLE.md 기준으로 다시 써야 함 |
 
 ## 반응 기록 양식
