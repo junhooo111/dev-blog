@@ -15,10 +15,15 @@ velog(그리고 이후 dev.to)에 올리는 글의 원문·이미지·말투 규
 - 글을 올리면 [index.md](index.md) 표에 한 줄(제목, 프로젝트, 게시일, URL, 메모)을 추가한다.
 - 글을 쓰다가 알게 된 말투·구성 교훈은 STYLE.md 에 올리고, 조사한 것은 `research/YYYY-MM-DD-*.md` 로 남긴다(질문, 신뢰도, 확인하지 못한 것 절 필수).
 
+## dev.to 영어본·초안 발행
+- 한국어 글을 영어로 옮길 때는 `.claude/skills/translate-post` 스킬을 쓴다. 결과는 같은 폴더의 `post.en.md`.
+- 초안 올리기: `node scripts/devto.mjs posts/<폴더>` (`--dry-run` 으로 먼저 점검). 설정·흐름은 [setup/devto-setup.md](setup/devto-setup.md).
+- API 키는 `.env.local`(gitignore)에만 둔다. 채팅·문서·커밋에 붙이지 않는다.
+
 ## 지켜야 할 것
 - **이 레포는 개인 계정(junhooo111)만 쓴다.** 로컬 git 설정과 `.git/hooks`(pre-commit, pre-push)가 막고 있다. 훅을 우회(`--no-verify`)하거나 지우지 않는다. 훅은 레포에 커밋하지 않는다(새 PC에서는 다시 만든다).
 - **글은 공개된다.** 회사 프로젝트 내용, 회사 이름, 비공개 레포의 기획 내용·식별자는 쓰지 않는다. 비공개 프로젝트는 구조만 쓴다.
-- 글 게시(velog, dev.to), 커뮤니티 홍보 게시는 사람이 직접 한다. AI가 대신 올리지 않는다.
+- 글 게시(velog, dev.to), 커뮤니티 홍보 게시는 사람이 직접 한다. AI가 대신 올리지 않는다. dev.to 는 `scripts/devto.mjs` 가 **초안만** 만들고(`published: false` 고정), 발행 버튼은 사람이 누른다.
 - 다른 사람의 글 문장을 옮기지 않는다. 패턴만 요약한다.
 - 숫자와 사실은 올리기 직전에 해당 프로젝트 저장소에서 다시 확인한다.
 - 커밋·푸시는 사용자가 요청할 때만 한다.
