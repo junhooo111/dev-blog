@@ -48,14 +48,12 @@ Claude Code 같은 AI 코딩 도구는 대화(세션)가 끝나면 그 내용을
 > <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
 >
 > **삐약 사전: KB**
-> Knowledge Base, 지식 베이스예요. 사람과 AI가 같이 읽는 프로젝트 전용 백과사전이에요. 표에 나오는 `CLAUDE.md`는 Claude Code가 세션을 열면 제일 먼저 읽는 지침 파일이고요. 삐약.
+> Knowledge Base, 지식 베이스예요. 사람과 AI가 같이 읽는 프로젝트 전용 백과사전이에요. 아래 목록에 나오는 `CLAUDE.md`는 Claude Code가 세션을 열면 제일 먼저 읽는 지침 파일이고요. 삐약.
 
-| 서랍 | 파일 | 답하는 질문 |
-|---|---|---|
-| 지도 | `CLAUDE.md`, `docs/README.md` | 뭐가 어디 있어? 뭘 돌려 봐야 해? |
-| 상태 | `docs/progress.md`, `docs/worklog.md` | 지금 어디까지 했어? 다음엔 뭘 해? |
-| 결정 | `docs/DECISIONS.md` (ADR) | **왜** 이렇게 정했어? |
-| 조사 | `docs/research/` | 이건 어디서 알아낸 거야? 얼마나 믿을 수 있어? |
+- **지도** (`CLAUDE.md`, `docs/README.md`): 뭐가 어디 있어? 뭘 돌려 봐야 해?
+- **상태** (`docs/progress.md`, `docs/worklog.md`): 지금 어디까지 했어? 다음엔 뭘 해?
+- **결정** (`docs/DECISIONS.md`, 줄여서 ADR): **왜** 이렇게 정했어?
+- **조사** (`docs/research/`): 이건 어디서 알아낸 거야? 얼마나 믿을 수 있어?
 
 새 직원이 할 일은 정해 뒀다. `CLAUDE.md`, 문서 지도, `progress.md` 순서로 읽는다. 퇴근할 때는 `worklog.md`에 기록하고 `progress.md`를 고친다. 마지막에는 AI가 스스로 이렇게 묻게 했다.
 
