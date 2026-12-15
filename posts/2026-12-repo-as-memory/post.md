@@ -45,9 +45,10 @@ Claude Code 같은 AI 코딩 도구는 대화(세션)가 끝나면 그 내용을
 
 지금 이 저장소의 `docs/`는 서랍 네 개로 나뉜다. 이런 문서 모음을 KB라고 부른다.
 
-| | 삐약 사전: KB |
-|:-:|---|
-| ![삐약](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif) | Knowledge Base, 지식 베이스예요. 사람과 AI가 같이 읽는 프로젝트 전용 백과사전이에요. 표에 나오는 `CLAUDE.md`는 Claude Code가 세션을 열면 제일 먼저 읽는 지침 파일이고요. 삐약. |
+> <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
+>
+> **삐약 사전: KB**
+> Knowledge Base, 지식 베이스예요. 사람과 AI가 같이 읽는 프로젝트 전용 백과사전이에요. 표에 나오는 `CLAUDE.md`는 Claude Code가 세션을 열면 제일 먼저 읽는 지침 파일이고요. 삐약.
 
 | 서랍 | 파일 | 답하는 질문 |
 |---|---|---|
@@ -68,9 +69,10 @@ Claude Code 같은 AI 코딩 도구는 대화(세션)가 끝나면 그 내용을
 
 그래서 결정은 ADR로 따로 적는다.
 
-| | 삐약 사전: ADR |
-|:-:|---|
-| ![삐약](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif) | Architecture Decision Record, 우리말로 "결정 기록"이에요. 뭘 정했는지보다 **왜 그렇게 정했고 뭘 버렸는지**를 결정 하나당 한 항목씩 남겨요. 삐약. |
+> <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
+>
+> **삐약 사전: ADR**
+> Architecture Decision Record, 우리말로 "결정 기록"이에요. 뭘 정했는지보다 **왜 그렇게 정했고 뭘 버렸는지**를 결정 하나당 한 항목씩 남겨요. 삐약.
 
 실제 항목 하나는 이렇게 생겼다.
 
@@ -102,18 +104,20 @@ README 그림을 만드는 스크립트가 `docs/images` 폴더를 통째로 지
 **남의 이름으로 나갈 뻔한 푸시**
 한 PC에 다른 GitHub 계정의 로그인이 저장돼 있었다. 개인 저장소 푸시가 그 계정으로 나가서 403으로 막혔다. 엄밀히는 남의 이름이 아니라 다른 계정이다. 사람은 나다. 문서에 "이 계정만 써"라고 적는 걸로는 부족하다고 느꼈다. 그래서 git 훅으로 막았다.
 
-| | 삐약 사전: 훅(hook) |
-|:-:|---|
-| ![삐약](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif) | 커밋이나 푸시 직전에 자동으로 돌아가는 검사 스크립트예요. 통과하지 못하면 커밋도 푸시도 거절돼요. 문 앞의 경비 아저씨 같은 거예요. 삐약. |
+> <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
+>
+> **삐약 사전: 훅(hook)**
+> 커밋이나 푸시 직전에 자동으로 돌아가는 검사 스크립트예요. 통과하지 못하면 커밋도 푸시도 거절돼요. 문 앞의 경비 아저씨 같은 거예요. 삐약.
 
 다른 계정의 이름이나 이메일로 커밋하면 `pre-commit`이, 푸시하면 `pre-push`가 거절한다. AI에게도 규칙을 줬다. 훅을 우회(`--no-verify`)하지 않는다.
 
 **펭귄 눈이 한 칸 움직이기 전에**
 이건 사고가 나기 전에 미리 막아 둔 경우다. [Dotchi Pet](https://github.com/junhooo111/dotchi-pet)의 동물 그림은 전부 코드가 그린다. 이미지 파일이 하나도 없다. 동물이 80종인데 파일이 없다. 그래서 고양이 귀를 고치다가 건드리지 않은 펭귄의 눈이 한 칸 움직일 수 있다. 펭귄 눈이 한 칸 움직이면 윙크다. 윙크하는 펭귄은 귀엽지만 의도한 게 아니다. 그래서 모든 동물의 완성된 그림을 해시로 저장하는 "그림 지문" 테스트를 뒀다. 그림이 바뀌면 지문이 달라져서 테스트가 실패하고, 일부러 바꿨을 때만 지문을 다시 저장한다. 여기에 규칙이 하나 붙는다. 바뀐 그림을 눈으로 확인한 뒤에 커밋한다. 해시는 "바뀌었다"만 알려 주지 "좋아졌다"는 모르니까.
 
-| | 삐약 사전: 해시 |
-|:-:|---|
-| ![삐약](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif) | 데이터를 짧은 문자열 "지문"으로 바꾼 값이에요. 같은 그림이면 늘 같은 지문이 나오고, 한 칸만 달라져도 지문이 완전히 달라져요. 삐약. |
+> <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
+>
+> **삐약 사전: 해시**
+> 데이터를 짧은 문자열 "지문"으로 바꾼 값이에요. 같은 그림이면 늘 같은 지문이 나오고, 한 칸만 달라져도 지문이 완전히 달라져요. 삐약.
 
 여기서 배운 건 하나다. 규칙을 문서에만 적어 두지 말고, 가능하면 **테스트나 훅으로 기계가 막게** 하는 것. AI도 사람도 문서는 가끔 안 읽는다. 나도 안 읽는다. 내가 쓴 문서인데도.
 
@@ -125,9 +129,10 @@ README 그림을 만드는 스크립트가 `docs/images` 폴더를 통째로 지
 
 AI에게 조사를 시키고 그 결과를 문서로 남기는 걸 DR이라고 부른다.
 
-| | 삐약 사전: DR |
-|:-:|---|
-| ![삐약](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif) | Deep Research, 심층 조사 기록이에요. 조사한 내용과 출처, 그리고 얼마나 믿을 수 있는지를 한 문서에 남겨요. 삐약. |
+> <img src="https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-chirp.gif" width="36" alt="삐약">
+>
+> **삐약 사전: DR**
+> Deep Research, 심층 조사 기록이에요. 조사한 내용과 출처, 그리고 얼마나 믿을 수 있는지를 한 문서에 남겨요. 삐약.
 
 문제는 AI가 조사를 하면 그럴듯한 이야기를 아주 자신 있게 쓴다는 거다. 자신감이 사실보다 먼저 온다. 그래서 조사 문서에는 형식을 강제했다.
 
