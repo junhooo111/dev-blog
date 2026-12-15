@@ -10,7 +10,7 @@ velog 첫 글 초안 (한국어, 한다체 독백, 유머 강화판. STYLE.md �
 
 # 내 AI 동료는 매일 입사 첫날이다. 그래서 저장소에 서랍 네 개를 달았다
 
-![병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-hello.png)
+![병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-hello.gif)
 
 *(내 바탕화면에는 병아리가 산다. 평소엔 말이 없다. 가끔 "이 버튼에 이름이 없어요" 하고 잔소리만 한다. 이 글의 마스코트고, 어려운 말이 나오면 "삐약 사전"으로 대신 설명해 준다.)*
 
@@ -22,7 +22,7 @@ velog 첫 글 초안 (한국어, 한다체 독백, 유머 강화판. STYLE.md �
 
 ## 매일이 입사 첫날인 직원
 
-![기억을 잃은 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-amnesia.png)
+![기억을 잃은 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-amnesia.gif)
 
 *(새 세션을 열 때마다 병아리는 이 표정이 된다. 나도 그렇다.)*
 
@@ -38,7 +38,7 @@ Claude Code 같은 AI 코딩 도구는 대화(세션)가 끝나면 그 내용을
 
 ## 서랍 네 개짜리 기억 보관함
 
-![문서를 읽는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-reader.png)
+![문서를 읽는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-reader.gif)
 
 *(안경을 쓰면 그럴듯해 보인다. 읽는 척이 아니라 진짜 읽는 중이다.)*
 
@@ -87,7 +87,7 @@ Claude Code 같은 AI 코딩 도구는 대화(세션)가 끝나면 그 내용을
 
 ## 사고가 날 때마다 규칙이 한 줄씩 늘었다
 
-![기사 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-knight.png)
+![기사 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-knight.gif)
 
 *(훅을 지키는 기사. 투구가 좀 크다. 눈은 보이는지 모르겠다.)*
 
@@ -114,7 +114,7 @@ README 그림을 만드는 스크립트가 `docs/images` 폴더를 통째로 지
 
 ## 내가 자는 새벽에도 굴러가게
 
-![야근하는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-night-shift.png)
+![야근하는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-night-shift.gif)
 
 *(새벽 근무 중인 병아리. 졸고 있지만 일은 한다고 믿는다.)*
 
@@ -127,7 +127,7 @@ README 그림을 만드는 스크립트가 `docs/images` 폴더를 통째로 지
 
 ## 모른다고 적는 칸
 
-![조사하는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-researcher.png)
+![조사하는 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-researcher.gif)
 
 *(외알 안경을 끼면 의심이 많아진다. 조사 문서에는 이 병아리가 필요하다.)*
 
@@ -154,7 +154,7 @@ AI에게 조사를 시키고 그 결과를 문서로 남기는 걸 DR이라고 �
 
 ## 문서에도 테스트를 걸었다
 
-![테스트 통과](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-tests-pass.png)
+![테스트 통과](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-tests-pass.gif)
 
 *(테스트가 통과하면 병아리가 반짝인다. 이 표정을 보려고 테스트를 쓴다.)*
 
@@ -176,7 +176,7 @@ AI에게 조사를 시키고 그 결과를 문서로 남기는 걸 DR이라고 �
 
 ## 마치며
 
-![졸업 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-scholar.png)
+![졸업 병아리](https://raw.githubusercontent.com/junhooo111/dev-blog/main/posts/2026-12-repo-as-memory/img/chick-scholar.gif)
 
 결정 기록 15개 쓰자고 하루를 썼다. 한 달 뒤의 나도, 그때 열릴 새 세션의 AI도 이걸 읽고 이어갈 수 있으면 된 거다. 다음엔 코드로 그린 동물이 어떻게 안 바뀌게 지키는지, 그림 지문 테스트를 따로 풀어 볼까 한다.
 
